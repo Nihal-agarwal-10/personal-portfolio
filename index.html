@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nihal Agarwal | Software Engineer & System Designer</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= BACKGROUND LAYER ================= -->
+
+    <canvas id="particle-canvas"></canvas>
+    <div class="spotlight"></div>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <nav>
+
+            <div class="logo">
+                NIHAL<span>.</span>
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#building">Building</a></li>
+
+                <li><a href="#projects">Work</a></li>
+
+                <li><a href="#leadership">Leadership</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-left">
+
+            <p class="intro">
+                HELLO, I'M
+            </p>
+
+            <h1>
+                Nihal <br>
+                <span>Agarwal</span>
+            </h1>
+
+            <p class="hero-text">
+
+                CSBS undergrad who designs systems before writing a line of code.
+                I work across requirements engineering, full-stack development,
+                and competitive programming — currently exploring AI products.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="primary-btn">
+
+                    Explore My Work →
+
+                </a>
+
+            </div>
+
+            <div class="socials">
+
+                <a href="https://github.com/Nihal-agarwal-10" target="_blank" rel="noopener">GitHub</a>
+
+                <a href="https://www.linkedin.com/in/nihalagarwal10" target="_blank" rel="noopener">LinkedIn</a>
+
+                <a href="mailto:agarwalnihal42@gmail.com">Email</a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-right">
+
+            <img src="images/Nihal.png" alt="Nihal Agarwal" onerror="this.style.display='none'">
+
+        </div>
+
+        <div class="scroll-indicator">
+
+            <span></span>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT / WHO I AM ================= -->
+
+    <section class="about reveal" id="about">
+
+        <div class="section-title">
+
+            <p>WHO I AM</p>
+
+            <h2>More Than Just Code.</h2>
+
+        </div>
+
+        <div class="about-container">
+
+            <div class="about-text">
+
+                <p>
+
+                    I design systems before I write code — turning vague
+                    problems into clean SRS docs and UML models. I also
+                    practice competitive programming, lead a few university
+                    communities, and I'm now building toward full stack
+                    and AI.
+
+                </p>
+
+            </div>
+
+            <div class="about-stats">
+
+                <div class="stat">
+
+                    <h3 data-target="15">0</h3>
+
+                    <span>UML & SRS Systems Designed</span>
+
+                </div>
+
+                <div class="stat">
+
+                    <h3 data-target="7">0</h3>
+
+                    <span>Leadership Roles Held</span>
+
+                </div>
+
+                <div class="stat">
+
+                    <h3 data-target="8">0</h3>
+
+                    <span>Certifications Earned</span>
+
+                </div>
+
+                <div class="stat">
+
+                    <h3 data-target="2027" data-no-count="true">2027</h3>
+
+                    <span>Graduation Year</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ================= SKILLS ================= -->
+
+        <div class="skills">
+
+            <div class="skills-col">
+
+                <h4>Languages</h4>
+
+                <div class="skill-tags">
+
+                    <span>Java</span>
+                    <span>C</span>
+                    <span>C++</span>
+                    <span>Python</span>
+                    <span>SQL</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript (learning)</span>
+
+                </div>
+
+            </div>
+
+            <div class="skills-col">
+
+                <h4>Concepts</h4>
+
+                <div class="skill-tags">
+
+                    <span>Data Structures & Algorithms</span>
+                    <span>OOP</span>
+                    <span>DBMS</span>
+                    <span>Operating Systems</span>
+                    <span>UML Modeling</span>
+                    <span>Requirements Engineering</span>
+                    <span>Probability & Statistics</span>
+
+                </div>
+
+            </div>
+
+            <div class="skills-col">
+
+                <h4>Tools & Platforms</h4>
+
+                <div class="skill-tags">
+
+                    <span>Git & GitHub</span>
+                    <span>VS Code</span>
+                    <span>LeetCode</span>
+                    <span>Draw.io / Lucidchart</span>
+                    <span>OpenAI API</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CURRENTLY BUILDING ================= -->
+
+    <section class="building reveal" id="building">
+
+        <div class="section-title">
+
+            <p>WHAT I'M BUILDING</p>
+
+            <h2>Currently Building.</h2>
+
+        </div>
+
+        <!-- Mock-Mind: featured concept block with architecture diagram -->
+
+        <div class="concept-card">
+
+            <div class="concept-left">
+
+                <span class="card-tag">Design Phase — Not Yet Built</span>
+
+                <h3>Mock-Mind</h3>
+
+                <p>
+
+                    An AI-powered voice interview coach. Before writing a
+                    single line, I mapped out how it should actually work —
+                    the flow below is the planned architecture, not a
+                    finished product. It'll be swapped for a real screenshot
+                    once it's built.
+
+                </p>
+
+                <div class="tech-stack">
+
+                    <span>Speech-to-Text</span>
+                    <span>LLM Evaluation</span>
+                    <span>Python</span>
+                    <span>OpenAI API</span>
+
+                </div>
+
+            </div>
+
+            <div class="concept-right">
+
+                <div class="flow-diagram">
+
+                    <div class="flow-step">
+                        <span class="flow-num">01</span>
+                        <div class="flow-text">
+                            <span class="flow-label">Voice Input</span>
+                            <span class="flow-sub">User speaks their answer</span>
+                        </div>
+                    </div>
+
+                    <div class="flow-arrow"></div>
+
+                    <div class="flow-step">
+                        <span class="flow-num">02</span>
+                        <div class="flow-text">
+                            <span class="flow-label">Speech-to-Text</span>
+                            <span class="flow-sub">Audio transcribed to text</span>
+                        </div>
+                    </div>
+
+                    <div class="flow-arrow"></div>
+
+                    <div class="flow-step">
+                        <span class="flow-num">03</span>
+                        <div class="flow-text">
+                            <span class="flow-label">Prompt Builder</span>
+                            <span class="flow-sub">Context assembled for the model</span>
+                        </div>
+                    </div>
+
+                    <div class="flow-arrow"></div>
+
+                    <div class="flow-step highlight">
+                        <span class="flow-num">04</span>
+                        <div class="flow-text">
+                            <span class="flow-label">LLM Evaluation</span>
+                            <span class="flow-sub">Answer scored against rubric</span>
+                        </div>
+                    </div>
+
+                    <div class="flow-arrow"></div>
+
+                    <div class="flow-step">
+                        <span class="flow-num">05</span>
+                        <div class="flow-text">
+                            <span class="flow-label">Feedback & Score</span>
+                            <span class="flow-sub">Result returned to user</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <p class="flow-caption">Planned architecture — concept stage</p>
+
+            </div>
+
+        </div>
+
+        <div class="cards cards-secondary">
+
+            <div class="card">
+
+                <span class="card-tag">In Progress</span>
+
+                <h3>This Portfolio</h3>
+
+                <p>
+                    Designing and developing this site from scratch — and
+                    rebuilding it section by section as I learn better
+                    front-end practices. Built in public, bugs included.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <span class="card-tag">Ongoing Goal</span>
+
+                <h3>The CP Grind</h3>
+
+                <p>
+                    Steady daily practice across Java and C — graphs, trees,
+                    DP, linked lists — working toward consistent contest
+                    performance and a stronger problem-solving instinct.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PROJECTS / FEATURED WORK ================= -->
+    <section class="projects reveal" id="projects">
+
+        <div class="section-title">
+
+            <p>FEATURED WORK</p>
+
+            <h2>System Design & Requirements Engineering.</h2>
+
+            <p class="section-subtitle">
+
+                15 real-world systems modeled end-to-end through requirements
+                and UML — and a few of them taken further into working,
+                compiled applications.
+
+            </p>
+
+        </div>
+
+        <div class="project-card">
+
+            <div class="project-left">
+
+                <span class="project-tag">
+                    C++ • OOP • File Handling
+                </span>
+
+                <h3>
+                    Library Management System
+                </h3>
+
+                <p>
+
+                    A working C++ console application — book issue/return,
+                    user management, persistent file storage, and admin
+                    controls, built on core OOP principles.
+
+                </p>
+
+                <div class="tech-stack">
+
+                    <span>C++</span>
+                    <span>OOP</span>
+                    <span>File Handling</span>
+                    <span>Console Application</span>
+
+                </div>
+
+                <div class="project-buttons">
+
+                    <a href="https://github.com/Nihal-agarwal-10/Library-Management-System" class="primary-btn" target="_blank" rel="noopener">
+
+                        View on GitHub
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="terminal-panel">
+
+                <div class="terminal-top">
+
+                    <div class="terminal-buttons">
+
+                        <span></span>
+                        <span></span>
+                        <span></span>
+
+                    </div>
+
+                    <div class="terminal-title">
+
+                        library_management.cpp
+
+                    </div>
+
+                </div>
+
+                <div class="terminal-body">
+
+                    <p><span class="t-prompt">$</span> ./library_management</p>
+                    <p class="t-output">Library Management System</p>
+                    <p class="t-output">────────────────────────────</p>
+                    <p class="t-output">1. Issue Book</p>
+                    <p class="t-output">2. Return Book</p>
+                    <p class="t-output">3. Search Catalogue</p>
+                    <p class="t-output">4. Admin Controls</p>
+                    <p><span class="t-prompt">&gt;</span> <span class="t-cursor"></span></p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="project-card reverse">
+
+            <div class="project-left">
+
+                <span class="project-tag">
+                    UML • SRS • System Design
+                </span>
+
+                <h3>
+                    Hospital / Recruitment Management
+                </h3>
+
+                <p>
+
+                    An end-to-end SRS for a recruitment system — applications,
+                    interview scheduling, and offer management — backed by
+                    activity and sequence diagrams.
+
+                </p>
+
+                <div class="tech-stack">
+
+                    <span>UML</span>
+                    <span>SRS Documentation</span>
+                    <span>Activity Diagrams</span>
+                    <span>Sequence Diagrams</span>
+
+                </div>
+
+                <div class="project-buttons">
+
+                    <a href="https://github.com/Nihal-agarwal-10/UML-Projects" class="primary-btn" target="_blank" rel="noopener">
+
+                        View on GitHub
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="doc-panel">
+
+                <div class="doc-top">
+
+                    <span class="doc-label">SPECIFICATION</span>
+
+                    <span class="doc-filename">Recruitment_SRS.pdf</span>
+
+                </div>
+
+                <div class="doc-body">
+
+                    <div class="doc-line doc-line-title"></div>
+                    <div class="doc-line"></div>
+                    <div class="doc-line doc-line-short"></div>
+
+                    <div class="doc-section">
+
+                        <span class="doc-section-label">3. System Modules</span>
+
+                        <ul class="module-list">
+
+                            <li>Candidate Application Tracking</li>
+                            <li>Interview Scheduling</li>
+                            <li>Evaluation Workflow</li>
+                            <li>Offer Management</li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="more-projects">
+
+            <p>
+
+                Plus 14 more systems covering Airline & Railway, BPO
+                Operations, Book Bank, Conference Management, Course
+                Reservation, Credit Card Processing, E-Book Registration,
+                Exam Registration, Foreign Trading, Passport Automation,
+                Stock Maintenance, Student Registration & Weather Forecast.
+
+            </p>
+
+            <a href="https://github.com/Nihal-agarwal-10/UML-Projects" class="secondary-btn" target="_blank" rel="noopener">
+
+                See All 15 Projects on GitHub
+
+            </a>
+
+        </div>
+
+        <div class="more-projects">
+
+            <p>
+
+                I've also built working applications beyond design docs —
+                a Banking Management System and Student Record Management
+                System in C++ using OOP and file handling, plus a Guess
+                the Number game in C.
+
+            </p>
+
+            <a href="https://github.com/Nihal-agarwal-10" class="secondary-btn" target="_blank" rel="noopener">
+
+                See More on GitHub
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ================= JOURNEY ================= -->
+
+    <section class="journey reveal" id="journey">
+
+        <div class="section-title">
+
+            <p>THE JOURNEY</p>
+
+            <h2>How I Got Here.</h2>
+
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot active"></div>
+
+                <div class="timeline-content">
+
+                    <span>2023</span>
+
+                    <h3>Started B.Tech CSBS</h3>
+
+                    <p>
+                        Began my Computer Science and Business Systems degree —
+                        first real exposure to programming, DSA, and how
+                        software actually gets built.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot active"></div>
+
+                <div class="timeline-content">
+
+                    <span>2024 — 2025</span>
+
+                    <h3>Leadership & System Design</h3>
+
+                    <p>
+                        Took on leadership roles across university clubs while
+                        going deep on UML modeling and requirements engineering.
+                    </p>
+
+                    <div class="milestone-badge">
+
+                        <strong>15</strong> end-to-end systems designed
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot active"></div>
+
+                <div class="timeline-content">
+
+                    <span>2025 — 2026</span>
+
+                    <h3>Certifications & AI</h3>
+
+                    <p>
+                        Picked up certifications in software engineering, AI,
+                        and generative AI from IBM and Coursera, while
+                        sharpening competitive programming fundamentals.
+                    </p>
+
+                    <div class="milestone-badge">
+
+                        <strong>8</strong> certifications earned
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-content">
+
+                    <span>Now</span>
+
+                    <h3>Full Stack & Product</h3>
+
+                    <p>
+                        Building toward AI products — starting with
+                        Mock-Mind — and strengthening full stack skills to go
+                        from design docs to working software.
+                    </p>
+
+                    <div class="milestone-badge milestone-active">
+
+                        In progress
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= LEADERSHIP ================= -->
+
+    <section class="leadership reveal" id="leadership">
+
+        <div class="section-title">
+
+            <p>BEYOND CODE</p>
+
+            <h2>Leadership & Communities.</h2>
+
+            <p class="section-subtitle">
+
+                Outside of system design and code, I've taken on leadership
+                roles across university clubs, fests, and organizations.
+
+            </p>
+
+        </div>
+
+        <div class="leadership-grid">
+
+            <div class="leadership-card featured">
+
+                <h3>SPIC MACAY</h3>
+
+                <span>President (2026 – 27)</span>
+
+                <p>Promoting Indian classical arts and heritage on campus.</p>
+
+            </div>
+
+            <div class="leadership-card featured">
+
+                <h3>PRAMANA</h3>
+
+                <span>Executive Board (2025 – 2026)</span>
+
+                <p>GITAM University's annual cultural-techno fest.</p>
+
+            </div>
+
+            <div class="leadership-card featured">
+
+                <h3>Kad.AI</h3>
+
+                <span>Vice President (2025)</span>
+
+                <p>Leading initiatives at the university's AI community.</p>
+
+            </div>
+
+        </div>
+
+        <div class="leadership-secondary">
+
+            <div class="leadership-row">
+
+                <h4>Table Tennis SIG</h4>
+
+                <span>Secretary (2025)</span>
+
+            </div>
+
+            <div class="leadership-row">
+
+                <h4>GMUN</h4>
+
+                <span>Marketing Advisor (2025 – 26)</span>
+
+            </div>
+
+            <div class="leadership-row">
+
+                <h4>NSS</h4>
+
+                <span>Active Participant</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section class="contact reveal" id="contact">
+
+        <div class="section-title">
+
+            <p>LET'S CONNECT</p>
+
+            <h2>Let's Build Something Together.</h2>
+
+        </div>
+
+        <p class="contact-line">Always interested in meaningful software, ambitious ideas, and interesting collaborations.</p>
+
+        <div class="contact-buttons">
+
+            <a href="https://www.linkedin.com/in/nihalagarwal10" target="_blank" rel="noopener">LinkedIn</a>
+
+            <a href="https://github.com/Nihal-agarwal-10" target="_blank" rel="noopener">GitHub</a>
+
+            <a href="mailto:agarwalnihal42@gmail.com">Email</a>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+
+                <div class="logo">NIHAL<span>.</span></div>
+
+                <p>Designing systems, then building them.</p>
+
+            </div>
+
+            <ul class="footer-links">
+
+                <li><a href="#about">About</a></li>
+                <li><a href="#building">Building</a></li>
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#leadership">Leadership</a></li>
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <div class="footer-socials">
+
+                <a href="https://github.com/Nihal-agarwal-10" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/in/nihalagarwal10" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="mailto:agarwalnihal42@gmail.com">Email</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 Nihal Agarwal</p>
+
+            <p>Built from scratch using HTML, CSS & JavaScript — designed and developed by Nihal Agarwal.</p>
+
+        </div>
+
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
